@@ -2,4 +2,4 @@
 # aprendiendo
 # Bienvenida
 # Actualiza descripción del proyecto
-# crear desfase entre remoto y local
+# creacion de desfase entre remoto y local
